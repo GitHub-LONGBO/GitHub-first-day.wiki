@@ -1,1 +1,1 @@
-Welcome to the GitHub-first-day wiki!
+Welcome to the GitHub wiki!
